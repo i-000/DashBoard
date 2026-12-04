@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:28:49.781319Z",
+  "updated_at": "2026-12-04T05:40:11.617100Z",
   "holdings": {
     "IE0032126645": {
       "name": "Vanguard U.S. 500 Stock Index Fund EUR Acc",
@@ -559,12 +559,16 @@
         {
           "date": "2026-12-01",
           "close": 296.1977
+        },
+        {
+          "date": "2026-12-02",
+          "close": 295.9362
         }
       ],
-      "last_close": 296.1977,
-      "prev_close": 295.8679,
-      "change_pct": 0.11,
-      "last_date": "2026-12-01",
+      "last_close": 295.9362,
+      "prev_close": 296.1977,
+      "change_pct": -0.09,
+      "last_date": "2026-12-02",
       "status": "ok"
     },
     "ES0156572002": {
@@ -893,12 +897,16 @@
         {
           "date": "2026-12-01",
           "close": 114.1726
+        },
+        {
+          "date": "2026-12-02",
+          "close": 114.7896
         }
       ],
-      "last_close": 114.1726,
-      "prev_close": 114.3757,
-      "change_pct": -0.18,
-      "last_date": "2026-12-01",
+      "last_close": 114.7896,
+      "prev_close": 114.1726,
+      "change_pct": 0.54,
+      "last_date": "2026-12-02",
       "status": "ok"
     },
     "LU0840158819": {
@@ -1231,12 +1239,16 @@
         {
           "date": "2026-12-02",
           "close": 158.67
+        },
+        {
+          "date": "2026-12-03",
+          "close": 158.64
         }
       ],
-      "last_close": 158.67,
-      "prev_close": 158.88,
-      "change_pct": -0.13,
-      "last_date": "2026-12-02",
+      "last_close": 158.64,
+      "prev_close": 158.67,
+      "change_pct": -0.02,
+      "last_date": "2026-12-03",
       "status": "ok"
     },
     "IE00B4ND3602": {
@@ -1569,12 +1581,16 @@
         {
           "date": "2026-12-01",
           "close": 64.335
+        },
+        {
+          "date": "2026-12-02",
+          "close": 65.15
         }
       ],
-      "last_close": 64.335,
-      "prev_close": 64.755,
-      "change_pct": -0.65,
-      "last_date": "2026-12-01",
+      "last_close": 65.15,
+      "prev_close": 64.335,
+      "change_pct": 1.27,
+      "last_date": "2026-12-02",
       "status": "ok"
     },
     "IE00B53SZB19": {
@@ -1907,12 +1923,16 @@
         {
           "date": "2026-12-01",
           "close": 1450.6
+        },
+        {
+          "date": "2026-12-02",
+          "close": 1447.8
         }
       ],
-      "last_close": 1450.6,
-      "prev_close": 1427.6,
-      "change_pct": 1.61,
-      "last_date": "2026-12-01",
+      "last_close": 1447.8,
+      "prev_close": 1450.6,
+      "change_pct": -0.19,
+      "last_date": "2026-12-02",
       "status": "ok"
     },
     "IE00063FT9K6": {
@@ -2245,12 +2265,16 @@
         {
           "date": "2026-12-01",
           "close": 8.19
+        },
+        {
+          "date": "2026-12-02",
+          "close": 8.256
         }
       ],
-      "last_close": 8.19,
-      "prev_close": 8.053,
-      "change_pct": 1.7,
-      "last_date": "2026-12-01",
+      "last_close": 8.256,
+      "prev_close": 8.19,
+      "change_pct": 0.81,
+      "last_date": "2026-12-02",
       "status": "ok"
     },
     "AAPL": {
@@ -2575,12 +2599,16 @@
         {
           "date": "2026-12-02",
           "close": 350.95
+        },
+        {
+          "date": "2026-12-03",
+          "close": 346.85
         }
       ],
-      "last_close": 350.95,
-      "prev_close": 351.19,
-      "change_pct": -0.07,
-      "last_date": "2026-12-02",
+      "last_close": 346.85,
+      "prev_close": 350.95,
+      "change_pct": -1.17,
+      "last_date": "2026-12-03",
       "status": "ok"
     },
     "SPCX": {
@@ -2905,12 +2933,16 @@
         {
           "date": "2026-12-02",
           "close": 139.87
+        },
+        {
+          "date": "2026-12-03",
+          "close": 138.74
         }
       ],
-      "last_close": 139.87,
-      "prev_close": 137.5,
-      "change_pct": 1.72,
-      "last_date": "2026-12-02",
+      "last_close": 138.74,
+      "prev_close": 139.87,
+      "change_pct": -0.81,
+      "last_date": "2026-12-03",
       "status": "ok"
     },
     "NL0010273215": {
@@ -3243,12 +3275,16 @@
         {
           "date": "2026-12-01",
           "close": 1216.2
+        },
+        {
+          "date": "2026-12-02",
+          "close": 1207.6
         }
       ],
-      "last_close": 1216.2,
-      "prev_close": 1222.0,
-      "change_pct": -0.47,
-      "last_date": "2026-12-01",
+      "last_close": 1207.6,
+      "prev_close": 1216.2,
+      "change_pct": -0.71,
+      "last_date": "2026-12-02",
       "status": "ok"
     }
   }
