@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:35:32.474648Z",
+  "updated_at": "2026-12-12T20:17:48.968945Z",
   "holdings": {
     "IE0032126645": {
       "name": "Vanguard U.S. 500 Stock Index Fund EUR Acc",
@@ -1311,12 +1311,16 @@
         {
           "date": "2026-12-10",
           "close": 158.76
+        },
+        {
+          "date": "2026-12-11",
+          "close": 158.73
         }
       ],
-      "last_close": 158.76,
-      "prev_close": 158.81,
-      "change_pct": -0.03,
-      "last_date": "2026-12-10",
+      "last_close": 158.73,
+      "prev_close": 158.76,
+      "change_pct": -0.02,
+      "last_date": "2026-12-11",
       "status": "ok"
     },
     "IE00B4ND3602": {
