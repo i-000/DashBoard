@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:51:45.784877Z",
+  "updated_at": "2026-12-16T00:51:13.968650Z",
   "holdings": {
     "IE0032126645": {
       "name": "Vanguard U.S. 500 Stock Index Fund EUR Acc",
@@ -591,12 +591,16 @@
         {
           "date": "2026-12-11",
           "close": 282.2004
+        },
+        {
+          "date": "2026-12-14",
+          "close": 284.913
         }
       ],
-      "last_close": 282.2004,
-      "prev_close": 289.9433,
-      "change_pct": -2.67,
-      "last_date": "2026-12-11",
+      "last_close": 284.913,
+      "prev_close": 282.2004,
+      "change_pct": 0.96,
+      "last_date": "2026-12-14",
       "status": "ok"
     },
     "ES0156572002": {
@@ -957,12 +961,16 @@
         {
           "date": "2026-12-11",
           "close": 115.2659
+        },
+        {
+          "date": "2026-12-14",
+          "close": 115.0092
         }
       ],
-      "last_close": 115.2659,
-      "prev_close": 115.4271,
-      "change_pct": -0.14,
-      "last_date": "2026-12-11",
+      "last_close": 115.0092,
+      "prev_close": 115.2659,
+      "change_pct": -0.22,
+      "last_date": "2026-12-14",
       "status": "ok"
     },
     "LU0840158819": {
@@ -1327,12 +1335,16 @@
         {
           "date": "2026-12-14",
           "close": 158.79
+        },
+        {
+          "date": "2026-12-15",
+          "close": 158.76
         }
       ],
-      "last_close": 158.79,
-      "prev_close": 158.73,
-      "change_pct": 0.04,
-      "last_date": "2026-12-14",
+      "last_close": 158.76,
+      "prev_close": 158.79,
+      "change_pct": -0.02,
+      "last_date": "2026-12-15",
       "status": "ok"
     },
     "IE00B4ND3602": {
@@ -2811,12 +2823,16 @@
         {
           "date": "2026-12-14",
           "close": 332.67
+        },
+        {
+          "date": "2026-12-15",
+          "close": 327.68
         }
       ],
-      "last_close": 332.67,
-      "prev_close": 338.65,
-      "change_pct": -1.77,
-      "last_date": "2026-12-14",
+      "last_close": 327.68,
+      "prev_close": 332.67,
+      "change_pct": -1.5,
+      "last_date": "2026-12-15",
       "status": "ok"
     },
     "SPCX": {
@@ -3173,12 +3189,16 @@
         {
           "date": "2026-12-14",
           "close": 146.95
+        },
+        {
+          "date": "2026-12-15",
+          "close": 149.25
         }
       ],
-      "last_close": 146.95,
-      "prev_close": 144.76,
-      "change_pct": 1.51,
-      "last_date": "2026-12-14",
+      "last_close": 149.25,
+      "prev_close": 146.95,
+      "change_pct": 1.57,
+      "last_date": "2026-12-15",
       "status": "ok"
     },
     "NL0010273215": {
