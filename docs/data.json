@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:22:54.914676Z",
+  "updated_at": "2026-12-28T13:48:14.761786Z",
   "holdings": {
     "IE0032126645": {
       "name": "Vanguard U.S. 500 Stock Index Fund EUR Acc",
@@ -1809,12 +1809,16 @@
         {
           "date": "2026-12-23",
           "close": 65.185
+        },
+        {
+          "date": "2026-12-28",
+          "close": 65.11
         }
       ],
-      "last_close": 65.185,
-      "prev_close": 65.23,
-      "change_pct": -0.07,
-      "last_date": "2026-12-23",
+      "last_close": 65.11,
+      "prev_close": 65.185,
+      "change_pct": -0.12,
+      "last_date": "2026-12-28",
       "status": "ok"
     },
     "IE00B53SZB19": {
@@ -2211,12 +2215,16 @@
         {
           "date": "2026-12-23",
           "close": 1490.0
+        },
+        {
+          "date": "2026-12-28",
+          "close": 1495.0
         }
       ],
-      "last_close": 1490.0,
-      "prev_close": 1471.2,
-      "change_pct": 1.28,
-      "last_date": "2026-12-23",
+      "last_close": 1495.0,
+      "prev_close": 1490.0,
+      "change_pct": 0.34,
+      "last_date": "2026-12-28",
       "status": "ok"
     },
     "IE00063FT9K6": {
@@ -2613,12 +2621,16 @@
         {
           "date": "2026-12-23",
           "close": 7.987
+        },
+        {
+          "date": "2026-12-28",
+          "close": 7.989
         }
       ],
-      "last_close": 7.987,
-      "prev_close": 7.956,
-      "change_pct": 0.39,
-      "last_date": "2026-12-23",
+      "last_close": 7.989,
+      "prev_close": 7.987,
+      "change_pct": 0.03,
+      "last_date": "2026-12-28",
       "status": "ok"
     },
     "AAPL": {
@@ -3807,12 +3819,16 @@
         {
           "date": "2026-12-24",
           "close": 1271.8
+        },
+        {
+          "date": "2026-12-28",
+          "close": 1257.0
         }
       ],
-      "last_close": 1271.8,
-      "prev_close": 1262.2,
-      "change_pct": 0.76,
-      "last_date": "2026-12-24",
+      "last_close": 1257.0,
+      "prev_close": 1271.8,
+      "change_pct": -1.16,
+      "last_date": "2026-12-28",
       "status": "ok"
     }
   }
